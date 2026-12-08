@@ -1,3 +1,7 @@
+### 1.0.1: 2026-12-08
+
+* Fix leaked connections hanging the server
+
 ### 1.0.0: 2026-11-16
 
 * Add every Uptime Kuma socket event as a tool
